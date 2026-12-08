@@ -31,18 +31,19 @@
     <h1 class="hero-title">Refining Google Drive's everyday Microinteractions</h1>
     <p>Refining Google Drive's existing microinteractions to improve discoverability and provide clearer feedback through motion and visual cues.</p>
 </section>
-<img src="media/googlehero.png" alt="Google Drive hero image" class="hero-image">
+<img src="media/final.gif" alt="Google Drive hero gif" class="hero-image" width="700" height="600">
     <section class="gd-overview">
     <div class="gd-overview-item">
 <h3>Project Overview</h3>
-<p>This project focused on enhancing three existing Google Drive microinteractions: the star button, share button, and the copy link popup.
-    By using the core principles of microinteractions: triggers, rules, feedback, and loops/modes, I explored different ways that these interactions could communicate feedback, improve discoverability, and animate differently.
-     The final prototype demonstrates how these refinements to interactions can create a different version of Google Drive's User experience.</p>
+<p>Google Drive offers users familiar tools for organizing, accessing, and sharing files. However, some everyday actions require navigating through multiple menus, lack clearer feedback, and can have messages on unexpected parts of the screen, thats why I wanted to create opportunities to make these interactions easier to find and understand.
+  For this project, I focused on refining three existing microinteractions: the Star Button, the Share Button, and the Copy Link Buttons. 
+  Throughout this project I explored different layouts, interactive states,types of buttons, and animations to make things clearer.
+ My final prototype shows how small changes to common interface elements can create a more intuitive and cohesive experience.</p>
 <a class="viewprototype-button"
    href="https://idm241-kav77.vercel.app/final/build/"
    target="_blank"
    rel="noopener noreferrer">
-   View the Prototype
+   View the live Prototype
 </a>
     </div>
     </section>
@@ -68,19 +69,85 @@
       <p> My goals were to keep the similar design system but make these buttons easier to find and to navigate.
       </p>
     </article>
+
     <h3>Process & Insights</h3>
     <article class="research-card">
-      <h4>User Feedback</h4>
-      <p>I had users test the existing interactions and then complete my iterations.</p>
-      
-      <img src="media/userfeedback.png" alt="User feedback image" class="user-feedback-image">
+      <h4>Establishing Interaction Behaviors</h4>
+      <p>I tested the existing interactions and then looked for things to improve.</p>
+    
+      <video class="video" width="700" height="400" controls>
+        <source src="media/ogGoogledrive.mp4" type="video/mp4" alt="User testing video">Original Google Drive interactions</video>
+   <p caption="video-caption"> Original Google Drive interactions</p>
     </article>
+   
+   <article class="research-card">
+    <h4>Mapping out the current interactions</h4>
+    <p>After examining the buttons current states, and interactions I began to plan how to make these
+      buttons more discoverable.</p>
+    <img src="media/starfiless.png" alt="How to Star Files" class="user-feedback-image" width="500" height="400">
+      <p caption="image-caption">Original Map of how to star files. Thought to myself there had to be a clearer way to communicate this.
+        When planning I realized that the star being nested under organize can be confusing because it isn't clear that the star would be nested under there.</p>
+    <img src="media/share+copy.png" alt="Sharing + Copying" class="findings-image" width="500" height="200">
+    <p caption="image-caption">Original Map of how to share a file, and copy a link. This process is more intuitive to user's, but only after they click on the 3 dots.
+      I wanted to find a way to make the share button more prominent, and accessible, because sharing files is a commonly used practice in Google Drive.
+    </p>
+      </article>
+  <article class="research-card">
+    <h4>Ideations</h4>
+    <p>In this phase, I started to try to make the buttons as easy to find as possible, by putting them on the cards.</p>
+  <img src="media/finalbuild3.png" alt="Final Build" class="finalbuild-image" width="600">
+ 
+  <p caption="image-caption">Recieved important feedback that these could all feel more cohesive instead of seperate elements.
+    I needed to find a way to visually group these elements together. I decided to structure it as list items instead of small blocks to make the design
+    feel more like Google Drive's existing design.
+  </p>
+</article>
+  <article class="research-card">
+    <h4>Development</h4>
+    <p>Once the look of the designs were finalized and corrected, I started to fix my code to make it functional again. 
+     I used HTML CSS and Javascript topics to create, transitions, interactive states, color changes, toggle if selected etc.</p>
+      <button class="repositiory" id="repository" title="repository"
+      link rel="https://github.com/keirav77/idm241-kav77">GitHub Repository</button>
+    </article>
+
     <article class="research-card">
       <h4>Prototyping</h4>
-      <p>I created multiple design iterations based on feedback and insights.
-      </p>
-      <img src="media/googleprototyping.png" alt="Prototyping image" class="prototyping-image">
+      <p>I then created multiple design iterations based on feedback and insights</p>
+      <img src="media/finalbuild.png" alt="Prototyping image" class="prototyping-image" width="600">
     </article>
+   <h3>The solution</h3>
+    
+
+<article class="research-card">
+<h4>Refining the experience</h4>
+<p>The final prototype combines 3 redesigned microinteractions into a seamless column format. 
+  This redesign take focuses on the animation of the interaction and the location, rather than redesigning Google's UI. Each interaction serves to eliminate confusion
+  whether that be discovery, or feedback. 
+</p>
+</article>
+<article class="research-card">
+  <h4> The Final Working prototype</h4>
+  <a href="https://idm241-kav77.vercel.app/final/build/" target="_blank" class="liveprototype">View my Live Protoype</a>
+  <break>
+  <img src="media/final.gif" alt="Final gif of the interactions" width="600" height="500"></img>
+</break>
+</article>
+
+<article class="research-card">
+  <h4>Star Button</h4>
+  <p>The Star button shows a more noticeable selected state through color changes and eye catching animation, making it easier to recognize the feedback that the file is starred.</p>
+  <h4>Share Button</h4>
+  <p>The Share Button is displayed on the main column to make sharing more accessible, there is now less steps with recognizable buttons that activate the share popup.</p>
+  <h4>Copy Link Button</h4>
+  <p>The Copy Link button now displays a green message in the box as a confirmation, instead of somewhere else on the screen.</p>
+</article>
+<h3>Results</h3>
+<p>Throughout this project, I thought about the importance of thinking about user's interaction with components that can sometimes go unnoticed.</p>
+<h3>Future Improvements</h3>
+<p>If I had additional time, I would conduct more user testing to see how users discover 
+  the redesigned actions compared to the original. I value the opinions of the User's and I would love to hear what they think about
+  these idea changes.</p>
   </div>
-     
-</body>
+</body>  
+
+</html>
