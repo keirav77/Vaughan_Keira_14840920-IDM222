@@ -591,6 +591,14 @@ img {
     display: flex;
     justify-content: flex-end;
 }
+.hero-image{
+    max-width: 100%;
+    height: auto;
+    border-radius: 5%;
+    padding: 12px 16px;
+    gap: 20px;
+    box-shadow: 0 4px 10px var(--info);
+}
 
 .hero-portrait img {
     width: 100%;
